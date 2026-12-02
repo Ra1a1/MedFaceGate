@@ -1,0 +1,53 @@
+# Dataset folders and archives
+/data/
+/datasets/
+/CPLFW/
+/CelebA-Spoof/
+/CelebA-Spoof-zips/
+/CelebA-Spoof-Source/
+/Metadata/
+/metas/
+/images/
+/aligned images/
+/sample/
+*.zip
+*.zip.[0-9][0-9][0-9]
+*.7z
+*.rar
+*.tar
+*.gz
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+pairs_CPLFW.txt
+*_label.txt
+*_label.json
+items_*.json
+
+# Generated analysis files
+/cplfw_analysis_outputs/
+/celeba_spoof_analysis_outputs/
+/CelebA_Spoof_Analysis/
+selected_*_images.csv
+image_quality*.csv
+archive_listing.txt
+archive_contents.txt
+files_to_extract.txt
+extraction_log.txt
+
+# Private data and local configuration
+/participant_data/
+/private/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+
+# Python and notebook cache
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
