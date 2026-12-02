@@ -1,6 +1,7 @@
-# MedFaceGate – Data Analysis
+# MedFaceGate 
+# Data Analysis
 
-Dataset analysis for Section 3.3 of the Graduation Project 1 report, before model development.
+
 
 ## CPLFW
 
@@ -10,7 +11,7 @@ Source: [CPLFW](https://www.whdeng.cn/CPLFW/index.html). The analysis uses the o
 
 ## CelebA-Spoof
 
-[CelebA_Spoof_Analysis.ipynb](CelebA_Spoof_Analysis.ipynb) examines class and attack-type distributions, annotation paths, shared subject IDs and image quality. The available archive contains 561,575 images, compared with 625,537 reported in the original paper. The archive has no separate validation directory; the reason for the difference has not been confirmed.
+[CelebA_Spoof_Analysis.ipynb](CelebA_Spoof_Analysis.ipynb) examines class and attack-type distributions, annotation paths, shared subject IDs and image quality. 
 
 Source: [CelebA-Spoof](https://github.com/ZhangYuanhan-AI/CelebA-Spoof). Keep the 74 archive volumes together and provide the folder or first `.zip.001` file path. The analysis uses 7-Zip to extract only the sampled images.
 
@@ -18,6 +19,5 @@ The quality sample contains 10,000 images (2,500 per split and class), selected 
 
 ## Notes
 
-Both notebooks were run in Google Colab. Python dependencies are listed in `requirements.txt`. CelebA-Spoof also requires 7-Zip and sufficient temporary storage for extraction. The notebooks contain statistical plots used for analysis; the final report figures were designed separately in Figma using the calculated results.
+Both notebooks were run in Google Colab. Python dependencies are listed in `requirements.txt`. CelebA-Spoof also requires 7-Zip and sufficient temporary storage for extraction. 
 
-Dataset images, annotations and participant data are not included. Obtain the datasets from their original sources subject to their access and research-use conditions.
